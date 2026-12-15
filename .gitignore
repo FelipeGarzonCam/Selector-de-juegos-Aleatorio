@@ -361,3 +361,5 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Datos locales del usuario (se crean al usar la app)
+Aleatorio2.0/Archivo/*.mrf
